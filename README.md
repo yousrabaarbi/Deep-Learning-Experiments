@@ -18,6 +18,3 @@ The notebooks retain the original Kaggle paths and saved outputs. Run sequential
 
 ## Limitations
 The face results compare particular checkpoints and a shared crop pipeline, not isolated losses or real classroom performance. The CIFAR-10 experiments use one seed and combine changes to regularization and training length. CIFAR-10 fine-tuning does not satisfy a requirement to fine-tune a face recognition model.
-
-## AI assistance
-ChatGPT assisted with experimental code, debugging, statistics explanations, and drafting the deliverables. The recorded Kaggle outputs were supplied by the authors. Verify all claims before submission.
